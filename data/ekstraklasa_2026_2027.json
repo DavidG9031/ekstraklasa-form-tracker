@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-19T03:30:13.022656+00:00",
+  "generated_at_utc": "2026-12-20T03:30:23.635575+00:00",
   "season": "2026/2027",
   "league": "Ekstraklasa",
   "total_matches": 306,
@@ -4700,25 +4700,16 @@
     {
       "match_id": "cmu75lh244wqjkm08uq8u38wj",
       "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
+      "kickoff_utc": "2027-02-05T17:00:00.000Z",
       "home_team_id": "cmri4pc2dd2lflb07pd5jog6k",
       "home_team_name": "Cracovia",
       "away_team_id": "cmri4pc91d2v2lb076eexs2yr",
       "away_team_name": "Śląsk Wrocław"
     },
     {
-      "match_id": "cmu75lh284wqlkm08r42u67r5",
-      "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
-      "home_team_id": "cmri0gkcqbr75lb07knzgw5yj",
-      "home_team_name": "Górnik Zabrze",
-      "away_team_id": "cmri4pc2ld2lklb07pka6goso",
-      "away_team_name": "Radomiak Radom"
-    },
-    {
       "match_id": "cmu75lh3l4wqnkm085w3ij2dc",
       "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
+      "kickoff_utc": "2027-02-05T19:30:00.000Z",
       "home_team_id": "cmri4pc2ad2ldlb072tmw50o3",
       "home_team_name": "Legia Warszawa",
       "away_team_id": "cmri4pc2qd2lolb07wz090b2r",
@@ -4727,52 +4718,61 @@
     {
       "match_id": "cmu75lhcm4wszkm08obgauyxm",
       "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
+      "kickoff_utc": "2027-02-06T13:45:00.000Z",
       "home_team_id": "cmri4pc2td2lrlb07s8vgqk3r",
       "home_team_name": "Motor Lublin",
       "away_team_id": "cmri4pc28d2lclb07pr43de75",
       "away_team_name": "Pogoń Szczecin"
     },
     {
-      "match_id": "cmu75lhcw4wt1km08hxyses8i",
-      "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
-      "home_team_id": "cmri4pc2pd2lnlb07dq8g37bg",
-      "home_team_name": "Piast Gliwice",
-      "away_team_id": "cmri0gkcobr74lb07hmo0x5wp",
-      "away_team_name": "Lech Poznań"
-    },
-    {
-      "match_id": "cmu75lhd14wt3km08vuaug2m6",
-      "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
-      "home_team_id": "cmri4pc2sd2lqlb07fj4yr4su",
-      "home_team_name": "Widzew Łódź",
-      "away_team_id": "cmri4pc2wd2ltlb07syyasg07",
-      "away_team_name": "Jagiellonia Białystok"
-    },
-    {
-      "match_id": "cmu75lhdl4wt5km08fhgnalup",
-      "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
-      "home_team_id": "cmri4pcadd2vtlb07pjw56rlh",
-      "home_team_name": "Wieczysta Kraków",
-      "away_team_id": "cmri4pc2vd2lslb07hxwqjacu",
-      "away_team_name": "GKS Katowice"
-    },
-    {
       "match_id": "cmu75lhdo4wt7km08w88u8pd3",
       "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
+      "kickoff_utc": "2027-02-06T16:30:00.000Z",
       "home_team_id": "cmri4pc2cd2lelb074mo18gxc",
       "home_team_name": "Wisła Płock",
       "away_team_id": "cmri4pc9ad2v6lb07lapi43w8",
       "away_team_name": "Wisła Kraków"
     },
     {
+      "match_id": "cmu75lhcw4wt1km08hxyses8i",
+      "round_label": "20",
+      "kickoff_utc": "2027-02-06T19:15:00.000Z",
+      "home_team_id": "cmri4pc2pd2lnlb07dq8g37bg",
+      "home_team_name": "Piast Gliwice",
+      "away_team_id": "cmri0gkcobr74lb07hmo0x5wp",
+      "away_team_name": "Lech Poznań"
+    },
+    {
+      "match_id": "cmu75lhdl4wt5km08fhgnalup",
+      "round_label": "20",
+      "kickoff_utc": "2027-02-07T11:15:00.000Z",
+      "home_team_id": "cmri4pcadd2vtlb07pjw56rlh",
+      "home_team_name": "Wieczysta Kraków",
+      "away_team_id": "cmri4pc2vd2lslb07hxwqjacu",
+      "away_team_name": "GKS Katowice"
+    },
+    {
+      "match_id": "cmu75lh284wqlkm08r42u67r5",
+      "round_label": "20",
+      "kickoff_utc": "2027-02-07T13:45:00.000Z",
+      "home_team_id": "cmri0gkcqbr75lb07knzgw5yj",
+      "home_team_name": "Górnik Zabrze",
+      "away_team_id": "cmri4pc2ld2lklb07pka6goso",
+      "away_team_name": "Radomiak Radom"
+    },
+    {
+      "match_id": "cmu75lhd14wt3km08vuaug2m6",
+      "round_label": "20",
+      "kickoff_utc": "2027-02-07T16:30:00.000Z",
+      "home_team_id": "cmri4pc2sd2lqlb07fj4yr4su",
+      "home_team_name": "Widzew Łódź",
+      "away_team_id": "cmri4pc2wd2ltlb07syyasg07",
+      "away_team_name": "Jagiellonia Białystok"
+    },
+    {
       "match_id": "cmu75lhdq4wt9km089fjdpqro",
       "round_label": "20",
-      "kickoff_utc": "2027-02-06T17:00:00.000Z",
+      "kickoff_utc": "2027-02-08T18:00:00.000Z",
       "home_team_id": "cmri4pc2rd2lplb07yw4d63sg",
       "home_team_name": "Zagłębie Lubin",
       "away_team_id": "cmri0gzopbwshlb072fuq65ip",
